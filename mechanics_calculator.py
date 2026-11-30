@@ -55,3 +55,6 @@ def run_physics_calculator() -> None:
 
 if __name__ == "__main__":
     run_physics_calculator()
+
+# 역학적 에너지 합계(운동에너지 + 위치에너지) 계산 추가
+    total_mechanical_energy = round(kinetic_energy + potential_energy, 2)
